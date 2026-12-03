@@ -660,8 +660,7 @@ if ocr_text.strip() and prediction is not None and prediction.language != "unkno
             if postprocessed.changes_applied
             else " · postprocessing: no changes needed"
         )
-        st.caption(f"Backend: {BACKEND_LABELS.get(translation.backend, translation.backend)} · "
-                   f"{translation.elapsed_s:.1f}s · source: {LANGUAGE_NAMES[translation.source_lang]}{applied_note}")
+        st.caption()
         st.download_button("Download translation", postprocessed.text,
                            file_name="translation_en.txt", mime="text/plain")
 
