@@ -45,7 +45,10 @@ from src.supabase_store import (
 )
 from src.translate import (TranslationError, TranslationResult, backend_status,
                            translate)
-
+try:
+    os.environ["GEMINI_API_KEY"] = st.secrets["GEMINI_API_KEY"]
+except Exception:
+    pass
 st.set_page_config(page_title="Manuscript Translation & Analysis System", layout="wide")
 st.markdown(
     """
