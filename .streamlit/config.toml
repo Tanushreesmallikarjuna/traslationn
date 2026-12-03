@@ -1,0 +1,7 @@
+[server]
+# Must stay >= MAX_FILE_MB in src/config.py
+maxUploadSize = 20
+
+[theme]
+base = "light"
+primaryColor = "#7c3aed"

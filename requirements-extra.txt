@@ -1,0 +1,14 @@
+# Optional extras. Install only what you can run on your machine:
+#   pip install -r requirements-extra.txt
+#
+# Tesseract (free, offline OCR): install the program FIRST, then this wrapper.
+#   Ubuntu/Debian: sudo apt-get install tesseract-ocr tesseract-ocr-kan tesseract-ocr-tel tesseract-ocr-tam
+#   macOS:         brew install tesseract tesseract-lang
+#   Windows:       https://github.com/UB-Mannheim/tesseract/wiki (tick the Indic languages)
+pytesseract>=0.3.10
+
+# Cloud OCR + best-quality translation + best handwriting OCR (needs GEMINI_API_KEY)
+google-genai>=1.0
+
+# Offline deep-learning OCR. LARGE download (PyTorch ~2 GB) - optional.
+# easyocr>=1.7
