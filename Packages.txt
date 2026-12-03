@@ -1,0 +1,4 @@
+tesseract-ocr
+tesseract-ocr-kan
+tesseract-ocr-tel
+tesseract-ocr-tam
