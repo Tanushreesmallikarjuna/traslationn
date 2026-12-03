@@ -156,7 +156,7 @@ def _translate_gemini(text: str, source_lang: str) -> str:
         from google.genai import types
     except Exception as exc:
         raise TranslationError("Install the Google SDK: pip install google-genai") from exc
-    model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+    model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
     from src.language_id import LANGUAGE_NAMES
     name = LANGUAGE_NAMES.get(source_lang, source_lang)
     prompt = (
