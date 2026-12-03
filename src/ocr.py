@@ -322,7 +322,7 @@ def run_gemini(image, lang: str | None = None, model: str | None = None) -> tupl
         from google.genai import types
     except Exception as exc:
         raise OcrError("Install the Google SDK: pip install google-genai") from exc
-    model = model or os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+    model = model or os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
     language_line = (f"The manuscript is in {lang}." if lang else
                      "It is written in Kannada, Telugu or Tamil.")
