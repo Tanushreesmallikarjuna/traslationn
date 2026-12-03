@@ -139,7 +139,7 @@ def answer_question(
             used_llm=False,
         )
 
-    model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+    model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
     prompt = (
         "You are a helpful manuscript research assistant. Answer the user's question using the "
         "retrieved excerpts from the translated & postprocessed manuscript below.\n"
